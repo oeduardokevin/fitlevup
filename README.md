@@ -1,60 +1,60 @@
-# FitLevup — App de Treino, Dieta e Evolução Corporal Gamificado
+# FitLevup — Gamified Training, Nutrition and Body-Progress App
 
-PWA de musculação, dieta e evolução corporal com gamificação no estilo Duolingo/Gymrats: sistema de XP, moedas, ofensivas (streaks) e rede social entre usuários, com um coach de IA integrado.
+PWA for strength training, nutrition and body progress, gamified in the style of Duolingo/Gymrats: XP, coins, streaks and a social network between users, with a built-in AI coach.
 
-## Funcionalidades
+## Features
 
-- **Treinos** — biblioteca de exercícios, planos de treino e geração assistida por IA
-- **Dieta e nutrição** — registro de refeições (inclusive por foto, com IA), relatório nutricional
-- **Pesagem e evolução corporal** — histórico por período, gráficos e comparação entre registros
-- **Gamificação** — XP, moedas, níveis e ofensivas diárias, com economia de pontos reversível (curtir/descurtir, editar, excluir)
-- **Rede social** — feed, curtidas e comentários entre usuários, com anti-abuso de pontuação
-- **Coach de IA** — treino, dieta, relatórios semanais e análise de evolução corporal via IA, sempre com linguagem cautelosa e sem diagnóstico médico
-- **PWA** — instalável, funciona offline com dados locais e sincroniza ao conectar
+- **Workouts**: exercise library, training plans and AI-assisted plan generation
+- **Diet and nutrition**: meal logging (including by photo, with AI) and nutrition reports
+- **Weigh-ins and body progress**: history by period, charts and comparisons between records
+- **Gamification**: XP, coins, levels and daily streaks, with a reversible points economy (like/unlike, edit, delete)
+- **Social network**: feed, likes and comments between users, with anti-abuse rules for points
+- **AI coach**: workouts, diet, weekly reports and body-progress analysis, always with careful wording and no medical diagnosis
+- **PWA**: installable, works offline with local data and syncs when back online
 
-## Stack técnica
+## Tech stack
 
-| Camada | Tecnologia |
+| Layer | Technology |
 |---|---|
-| Frontend | JavaScript (vanilla), HTML, CSS — sem framework, foco em performance |
-| Backend / Banco de dados | Supabase (Postgres, Auth, RLS) |
-| IA | Funções serverless (Vercel) integradas a um provedor de IA |
+| Frontend | Vanilla JavaScript, HTML, CSS: no framework, built for performance |
+| Backend / Database | Supabase (Postgres, Auth, RLS) |
+| AI | Serverless functions (Vercel) connected to an AI provider |
 | Deploy | Vercel |
 
-## Estrutura do projeto
+## Project structure
 
 ```
 js/
-  app.js, screens.js, ui.js   núcleo da aplicação e navegação
-  workouts.js, foods.js        treino e nutrição
-  gamification.js, economy.js  XP, moedas e regras de recompensa
-  social.js                    feed e interações entre usuários
-  ai.js, ai-ui.js              integração com o coach de IA
-  supabaseClient.js, db.js     acesso a dados
-css/            estilos
-assets/exercises/  biblioteca de exercícios (mídia e metadados)
-api/            funções serverless de IA (treino, dieta, relatórios, chat)
-supabase/       schema, seed da biblioteca de exercícios e políticas de segurança (RLS)
+  app.js, screens.js, ui.js    app core and navigation
+  workouts.js, foods.js        training and nutrition
+  gamification.js, economy.js  XP, coins and reward rules
+  social.js                    feed and user interactions
+  ai.js, ai-ui.js              AI coach integration
+  supabaseClient.js, db.js     data access
+css/               styles
+assets/exercises/  exercise library (media and metadata)
+api/               serverless AI functions (workouts, diet, reports, chat)
+supabase/          schema, exercise library seed and security policies (RLS)
 ```
 
-## Rodando localmente
+## Running locally
 
-Funciona 100% localmente sem nenhuma configuração — os dados ficam no próprio dispositivo. Para login real e sincronização entre dispositivos, configure um projeto [Supabase](https://supabase.com):
+Works 100% locally with zero configuration: data stays on the device. For real login and sync across devices, set up a [Supabase](https://supabase.com) project:
 
 ```bash
-cp .env.example .env.local   # preencha com as credenciais do seu projeto Supabase
+cp .env.example .env.local   # fill in your Supabase project credentials
 ```
 
-Rode `supabase/schema.sql` no SQL Editor do Supabase para criar as tabelas e as políticas de segurança.
+Run `supabase/schema.sql` in the Supabase SQL Editor to create the tables and security policies.
 
-## Segurança
+## Security
 
-Controle de acesso via Row Level Security diretamente no banco de dados Postgres. Chaves de IA ficam restritas ao backend (funções serverless), nunca expostas no frontend.
+Access control is enforced with Row Level Security directly in Postgres. AI keys stay on the backend (serverless functions) and are never exposed to the frontend.
 
-## Licença
+## License
 
-Distribuído sob a licença MIT. Veja [LICENSE](./LICENSE).
+Distributed under the MIT License. See [LICENSE](./LICENSE).
 
 ---
 
-Desenvolvido por **Eduardo Kevin** — [GitHub](https://github.com/oeduardokevin)
+Built by **Eduardo Kevin** (oeduardokvn) · [Portfolio](https://oeduardokvn.vercel.app) · [GitHub](https://github.com/oeduardokevin) · [LinkedIn](https://www.linkedin.com/in/eduardo-kevin/)
