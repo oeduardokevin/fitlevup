@@ -1,0 +1,364 @@
+{
+  "source": "yuhonas/free-exercise-db",
+  "license": "The Unlicense / Public Domain",
+  "generated_at": "2026-06-28",
+  "items": [
+    {
+      "exercise_key": "supino-reto",
+      "exercise_name": "Supino reto",
+      "file": "assets/exercises/gifs/peito/supino-reto.gif",
+      "source_exercise_id": "Barbell_Bench_Press_-_Medium_Grip",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Bench_Press_-_Medium_Grip"
+    },
+    {
+      "exercise_key": "supino-inclinado",
+      "exercise_name": "Supino inclinado",
+      "file": "assets/exercises/gifs/peito/supino-inclinado.gif",
+      "source_exercise_id": "Hammer_Grip_Incline_DB_Bench_Press",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hammer_Grip_Incline_DB_Bench_Press"
+    },
+    {
+      "exercise_key": "supino-declinado",
+      "exercise_name": "Supino declinado",
+      "file": "assets/exercises/gifs/peito/supino-declinado.gif",
+      "source_exercise_id": "Decline_Barbell_Bench_Press",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Decline_Barbell_Bench_Press"
+    },
+    {
+      "exercise_key": "crucifixo",
+      "exercise_name": "Crucifixo",
+      "file": "assets/exercises/gifs/peito/crucifixo.gif",
+      "source_exercise_id": "Dumbbell_Flyes",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Flyes"
+    },
+    {
+      "exercise_key": "crucifixo-maquina",
+      "exercise_name": "Crucifixo máquina (voador)",
+      "file": "assets/exercises/gifs/peito/crucifixo-maquina.gif",
+      "source_exercise_id": "Butterfly",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Butterfly"
+    },
+    {
+      "exercise_key": "crossover",
+      "exercise_name": "Crossover na polia",
+      "file": "assets/exercises/gifs/peito/crossover.gif",
+      "source_exercise_id": "Cable_Crossover",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Crossover"
+    },
+    {
+      "exercise_key": "flexao",
+      "exercise_name": "Flexão de braço",
+      "file": "assets/exercises/gifs/peito/flexao.gif",
+      "source_exercise_id": "Pushups",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Pushups"
+    },
+    {
+      "exercise_key": "puxada-alta",
+      "exercise_name": "Puxada alta (pulldown)",
+      "file": "assets/exercises/gifs/costas/puxada-alta.gif",
+      "source_exercise_id": "Wide-Grip_Lat_Pulldown",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Wide-Grip_Lat_Pulldown"
+    },
+    {
+      "exercise_key": "remada-baixa",
+      "exercise_name": "Remada baixa",
+      "file": "assets/exercises/gifs/costas/remada-baixa.gif",
+      "source_exercise_id": "Seated_Cable_Rows",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Cable_Rows"
+    },
+    {
+      "exercise_key": "remada-curvada",
+      "exercise_name": "Remada curvada",
+      "file": "assets/exercises/gifs/costas/remada-curvada.gif",
+      "source_exercise_id": "Bent_Over_Barbell_Row",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bent_Over_Barbell_Row"
+    },
+    {
+      "exercise_key": "remada-serrote",
+      "exercise_name": "Remada serrote (unilateral)",
+      "file": "assets/exercises/gifs/costas/remada-serrote.gif",
+      "source_exercise_id": "One-Arm_Dumbbell_Row",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/One-Arm_Dumbbell_Row"
+    },
+    {
+      "exercise_key": "barra-fixa",
+      "exercise_name": "Barra fixa",
+      "file": "assets/exercises/gifs/costas/barra-fixa.gif",
+      "source_exercise_id": "Pullups",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Pullups"
+    },
+    {
+      "exercise_key": "levantamento-terra",
+      "exercise_name": "Levantamento terra",
+      "file": "assets/exercises/gifs/costas/levantamento-terra.gif",
+      "source_exercise_id": "Barbell_Deadlift",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Deadlift"
+    },
+    {
+      "exercise_key": "agachamento-livre",
+      "exercise_name": "Agachamento livre",
+      "file": "assets/exercises/gifs/pernas/agachamento-livre.gif",
+      "source_exercise_id": "Barbell_Squat",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Squat"
+    },
+    {
+      "exercise_key": "leg-press",
+      "exercise_name": "Leg press 45°",
+      "file": "assets/exercises/gifs/pernas/leg-press.gif",
+      "source_exercise_id": "Leg_Press",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Leg_Press"
+    },
+    {
+      "exercise_key": "hack-squat",
+      "exercise_name": "Hack squat",
+      "file": "assets/exercises/gifs/pernas/hack-squat.gif",
+      "source_exercise_id": "Hack_Squat",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hack_Squat"
+    },
+    {
+      "exercise_key": "cadeira-extensora",
+      "exercise_name": "Cadeira extensora",
+      "file": "assets/exercises/gifs/pernas/cadeira-extensora.gif",
+      "source_exercise_id": "Leg_Extensions",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Leg_Extensions"
+    },
+    {
+      "exercise_key": "mesa-flexora",
+      "exercise_name": "Mesa flexora",
+      "file": "assets/exercises/gifs/pernas/mesa-flexora.gif",
+      "source_exercise_id": "Lying_Leg_Curls",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Lying_Leg_Curls"
+    },
+    {
+      "exercise_key": "cadeira-flexora",
+      "exercise_name": "Cadeira flexora",
+      "file": "assets/exercises/gifs/pernas/cadeira-flexora.gif",
+      "source_exercise_id": "Seated_Leg_Curl",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Leg_Curl"
+    },
+    {
+      "exercise_key": "stiff",
+      "exercise_name": "Stiff",
+      "file": "assets/exercises/gifs/pernas/stiff.gif",
+      "source_exercise_id": "Romanian_Deadlift",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Romanian_Deadlift"
+    },
+    {
+      "exercise_key": "avanco",
+      "exercise_name": "Avanço (afundo)",
+      "file": "assets/exercises/gifs/pernas/avanco.gif",
+      "source_exercise_id": "Dumbbell_Lunges",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Lunges"
+    },
+    {
+      "exercise_key": "bulgaro",
+      "exercise_name": "Agachamento búlgaro",
+      "file": "assets/exercises/gifs/pernas/bulgaro.gif",
+      "source_exercise_id": "Elevated_Back_Lunge",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Elevated_Back_Lunge"
+    },
+    {
+      "exercise_key": "panturrilha-pe",
+      "exercise_name": "Panturrilha em pé",
+      "file": "assets/exercises/gifs/panturrilha/panturrilha-pe.gif",
+      "source_exercise_id": "Standing_Calf_Raises",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Standing_Calf_Raises"
+    },
+    {
+      "exercise_key": "panturrilha-sentado",
+      "exercise_name": "Panturrilha sentado",
+      "file": "assets/exercises/gifs/panturrilha/panturrilha-sentado.gif",
+      "source_exercise_id": "Seated_Calf_Raise",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Calf_Raise"
+    },
+    {
+      "exercise_key": "elevacao-pelvica",
+      "exercise_name": "Elevação pélvica (hip thrust)",
+      "file": "assets/exercises/gifs/gluteos/elevacao-pelvica.gif",
+      "source_exercise_id": "Barbell_Hip_Thrust",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Hip_Thrust"
+    },
+    {
+      "exercise_key": "gluteo-polia",
+      "exercise_name": "Glúteo na polia (coice)",
+      "file": "assets/exercises/gifs/gluteos/gluteo-polia.gif",
+      "source_exercise_id": "Glute_Kickback",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Glute_Kickback"
+    },
+    {
+      "exercise_key": "abdutora",
+      "exercise_name": "Cadeira abdutora",
+      "file": "assets/exercises/gifs/gluteos/abdutora.gif",
+      "source_exercise_id": "Thigh_Abductor",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Thigh_Abductor"
+    },
+    {
+      "exercise_key": "adutora",
+      "exercise_name": "Cadeira adutora",
+      "file": "assets/exercises/gifs/pernas/adutora.gif",
+      "source_exercise_id": "Thigh_Adductor",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Thigh_Adductor"
+    },
+    {
+      "exercise_key": "desenvolvimento",
+      "exercise_name": "Desenvolvimento",
+      "file": "assets/exercises/gifs/ombros/desenvolvimento.gif",
+      "source_exercise_id": "Dumbbell_Shoulder_Press",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Shoulder_Press"
+    },
+    {
+      "exercise_key": "elevacao-lateral",
+      "exercise_name": "Elevação lateral",
+      "file": "assets/exercises/gifs/ombros/elevacao-lateral.gif",
+      "source_exercise_id": "Side_Lateral_Raise",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Side_Lateral_Raise"
+    },
+    {
+      "exercise_key": "elevacao-frontal",
+      "exercise_name": "Elevação frontal",
+      "file": "assets/exercises/gifs/ombros/elevacao-frontal.gif",
+      "source_exercise_id": "Side_Laterals_to_Front_Raise",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Side_Laterals_to_Front_Raise"
+    },
+    {
+      "exercise_key": "remada-alta",
+      "exercise_name": "Remada alta",
+      "file": "assets/exercises/gifs/ombros/remada-alta.gif",
+      "source_exercise_id": "Standing_Dumbbell_Upright_Row",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Standing_Dumbbell_Upright_Row"
+    },
+    {
+      "exercise_key": "crucifixo-invertido",
+      "exercise_name": "Crucifixo invertido",
+      "file": "assets/exercises/gifs/ombros/crucifixo-invertido.gif",
+      "source_exercise_id": "Reverse_Flyes",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Reverse_Flyes"
+    },
+    {
+      "exercise_key": "face-pull",
+      "exercise_name": "Face pull",
+      "file": "assets/exercises/gifs/ombros/face-pull.gif",
+      "source_exercise_id": "Face_Pull",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Face_Pull"
+    },
+    {
+      "exercise_key": "rosca-direta",
+      "exercise_name": "Rosca direta",
+      "file": "assets/exercises/gifs/biceps/rosca-direta.gif",
+      "source_exercise_id": "Barbell_Curl",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Curl"
+    },
+    {
+      "exercise_key": "rosca-alternada",
+      "exercise_name": "Rosca alternada",
+      "file": "assets/exercises/gifs/biceps/rosca-alternada.gif",
+      "source_exercise_id": "Seated_Dumbbell_Curl",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Dumbbell_Curl"
+    },
+    {
+      "exercise_key": "rosca-martelo",
+      "exercise_name": "Rosca martelo",
+      "file": "assets/exercises/gifs/biceps/rosca-martelo.gif",
+      "source_exercise_id": "Hammer_Curls",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hammer_Curls"
+    },
+    {
+      "exercise_key": "rosca-scott",
+      "exercise_name": "Rosca scott",
+      "file": "assets/exercises/gifs/biceps/rosca-scott.gif",
+      "source_exercise_id": "Preacher_Curl",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Preacher_Curl"
+    },
+    {
+      "exercise_key": "rosca-concentrada",
+      "exercise_name": "Rosca concentrada",
+      "file": "assets/exercises/gifs/biceps/rosca-concentrada.gif",
+      "source_exercise_id": "Concentration_Curls",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Concentration_Curls"
+    },
+    {
+      "exercise_key": "triceps-pulley",
+      "exercise_name": "Tríceps pulley",
+      "file": "assets/exercises/gifs/triceps/triceps-pulley.gif",
+      "source_exercise_id": "Triceps_Pushdown_-_Rope_Attachment",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Triceps_Pushdown_-_Rope_Attachment"
+    },
+    {
+      "exercise_key": "triceps-testa",
+      "exercise_name": "Tríceps testa",
+      "file": "assets/exercises/gifs/triceps/triceps-testa.gif",
+      "source_exercise_id": "EZ-Bar_Skullcrusher",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/EZ-Bar_Skullcrusher"
+    },
+    {
+      "exercise_key": "triceps-frances",
+      "exercise_name": "Tríceps francês",
+      "file": "assets/exercises/gifs/triceps/triceps-frances.gif",
+      "source_exercise_id": "Decline_Dumbbell_Triceps_Extension",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Decline_Dumbbell_Triceps_Extension"
+    },
+    {
+      "exercise_key": "mergulho",
+      "exercise_name": "Mergulho (paralelas)",
+      "file": "assets/exercises/gifs/triceps/mergulho.gif",
+      "source_exercise_id": "Dips_-_Triceps_Version",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dips_-_Triceps_Version"
+    },
+    {
+      "exercise_key": "prancha",
+      "exercise_name": "Prancha",
+      "file": "assets/exercises/gifs/abdomen/prancha.gif",
+      "source_exercise_id": "Plank",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Plank"
+    },
+    {
+      "exercise_key": "abdominal-crunch",
+      "exercise_name": "Abdominal crunch",
+      "file": "assets/exercises/gifs/abdomen/abdominal-crunch.gif",
+      "source_exercise_id": "Crunches",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Crunches"
+    },
+    {
+      "exercise_key": "abdominal-infra",
+      "exercise_name": "Abdominal infra (elevação de pernas)",
+      "file": "assets/exercises/gifs/abdomen/abdominal-infra.gif",
+      "source_exercise_id": "Flat_Bench_Lying_Leg_Raise",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Flat_Bench_Lying_Leg_Raise"
+    },
+    {
+      "exercise_key": "obliquo",
+      "exercise_name": "Abdominal oblíquo",
+      "file": "assets/exercises/gifs/abdomen/obliquo.gif",
+      "source_exercise_id": "Russian_Twist",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Russian_Twist"
+    },
+    {
+      "exercise_key": "esteira",
+      "exercise_name": "Esteira",
+      "file": "assets/exercises/gifs/cardio/esteira.gif",
+      "source_exercise_id": "Running_Treadmill",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Running_Treadmill"
+    },
+    {
+      "exercise_key": "bike",
+      "exercise_name": "Bike ergométrica",
+      "file": "assets/exercises/gifs/cardio/bike.gif",
+      "source_exercise_id": "Recumbent_Bike",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Recumbent_Bike"
+    },
+    {
+      "exercise_key": "eliptico",
+      "exercise_name": "Elíptico",
+      "file": "assets/exercises/gifs/cardio/eliptico.gif",
+      "source_exercise_id": "Elliptical_Trainer",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Elliptical_Trainer"
+    },
+    {
+      "exercise_key": "corda",
+      "exercise_name": "Pular corda",
+      "file": "assets/exercises/gifs/cardio/corda.gif",
+      "source_exercise_id": "Rope_Jumping",
+      "source_url": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Rope_Jumping"
+    }
+  ]
+}
